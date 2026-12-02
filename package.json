@@ -1,0 +1,50 @@
+{
+  "name": "@aibrain/cli",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "aibrain: the AI Brain command line client (OAuth 2.1 login, curated tool surface, portable agent skills)",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AIbrainplatform/aibrain-cli.git"
+  },
+  "homepage": "https://github.com/AIbrainplatform/aibrain-cli#readme",
+  "bugs": {
+    "url": "https://github.com/AIbrainplatform/aibrain-cli/issues"
+  },
+  "bin": {
+    "aibrain": "./dist/aibrain.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "keywords": [
+    "aibrain",
+    "ai-brain",
+    "cli",
+    "agent-skills",
+    "oauth"
+  ],
+  "scripts": {
+    "check:types": "tsc -p tsconfig.json --noEmit",
+    "build": "rolldown -c rolldown.config.mjs",
+    "test": "vitest run",
+    "prepack": "rolldown -c rolldown.config.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "rolldown": "^1.2.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5"
+  }
+}
